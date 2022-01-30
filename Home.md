@@ -19,6 +19,7 @@ The sheet contains a lot of columns with internal superFreq metrics and statisti
 **COSMIC_genes**: the genes in the copy number segment that are also COSMIC census genes, ie thought to be cancer related.
 
 The remaining columns are unlikely to be helpful to most users:
+
 **x1**: start in a one-number position coordinate running across all chromsomes from 1 to a bit above 3 billions for a human.  
 **x2**: end in a one-number position coordinate running across all chromsomes from 1 to a bit above 3 billions for a human.  
 **df**: degrees of freedom of the t-distribution used to model the log fold change M (with the help of limma-voom).
@@ -30,7 +31,7 @@ The remaining columns are unlikely to be helpful to most users:
 **odsHet**: odds of the segment being balanced.  
 **stat**: log odds of the segment being balanced.  
 **nullStat**: Expected log odds under the null hypothesis of balanced alleles.  
-altStat: Expected log odds under the alternative hypothesis of unbalanced allele with fraction f.  
+**altStat**: Expected log odds under the alternative hypothesis of unbalanced allele with fraction f.  
 **nullStatErr**: Expected variability of log odds in null hypothesis.  
 **altStatErr**: Expected variability of log odds in alternative hypothesis.  
 **postHet**: Posterior probability that the alleles are balanced in the segment, ie that the true value of f is 0.5.  
